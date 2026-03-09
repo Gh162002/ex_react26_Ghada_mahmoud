@@ -1,0 +1,32 @@
+{
+  "properties": [
+    {
+      "id": "1",
+      "title": "Maison de campagne",
+      "address": "456 Chemin des Fleurs",
+      "price": 250,
+      "views": 1,
+      "available": true,
+      "ratings": []
+    },
+    {
+      "id": "2",
+      "title": "Studio en centre-ville",
+      "address": "789 Avenue du Centre",
+      "price": 800,
+      "views": 0,
+      "available": true,
+      "ratings": []
+    },
+    {
+      "id": "3",
+      "title": "Villa avec piscine",
+      "address": "12 Rue des Roses",
+      "price": 1500,
+      "views": 0,
+      "available": true,
+      "ratings": []
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
